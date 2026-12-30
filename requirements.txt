@@ -1,0 +1,24 @@
+# LLM та LangChain / LangGraph
+google-genai>=1.10.0
+langchain>=0.3.20
+langchain-core>=0.3.45
+langchain-google-genai>=2.1.0
+langgraph>=0.3.20
+
+# CrewAI + Gemini (через LiteLLM)
+crewai>=0.114.0
+litellm>=1.63.0
+
+# MCP (Model Context Protocol)
+mcp>=1.6.0,<2.0.0
+langchain-mcp-adapters>=0.0.9
+
+# Observability (LangSmith + OpenTelemetry для CrewAI)
+langsmith>=0.3.18
+opentelemetry-sdk>=1.30.0
+openinference-instrumentation-crewai>=0.1.7
+
+# Валідація, конфігурація та тестування
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+pytest>=8.3.0
